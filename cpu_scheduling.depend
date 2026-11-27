@@ -1,0 +1,61 @@
+# depslib dependency file v1.0
+1777317921 source:c:\code\cpu_scheduling\fcfs.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777318207 c:\code\cpu_scheduling\include\scheduler.h
+	<vector>
+	"process.h"
+
+1777318144 c:\code\cpu_scheduling\include\process.h
+
+1777318296 source:c:\code\cpu_scheduling\main.cpp
+	<iostream>
+	<vector>
+	<iomanip>
+	"scheduler.h"
+	"compare.h"
+	<cstdlib>
+	<ctime>
+
+1777317661 c:\code\cpu_scheduling\include\compare.h
+	"scheduler.h"
+
+1777317956 source:c:\code\cpu_scheduling\mlfq.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777317993 source:c:\code\cpu_scheduling\mlq.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777318026 source:c:\code\cpu_scheduling\priority_np.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777318060 source:c:\code\cpu_scheduling\priority_p.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777318168 source:c:\code\cpu_scheduling\rr.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777318231 source:c:\code\cpu_scheduling\sjf.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777317628 source:c:\code\cpu_scheduling\src\compare.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+	"compare.h"
+
+1777318274 source:c:\code\cpu_scheduling\srtf.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+
+1777319625 source:c:\code\cpu_scheduling\compare.cpp
+	<bits/stdc++.h>
+	"scheduler.h"
+	"compare.h"
+
